@@ -1,0 +1,41 @@
+{
+  "last_run": "2026-12-03",
+  "taught_methods": [
+    "Analysis of Competing Hypotheses (ACH)",
+    "Infrastructure Pivoting via Certificate Transparency & Passive DNS Correlation",
+    "Source Placement-Access-Motivation (PAM) Profiling & Sub-Source Chain Auditing"
+  ],
+  "recent_stories": [
+    "Russian Intelligence Services Sustain Below-Threshold Sabotage Across European Infrastructure",
+    "Border Indicators Point to Potential Kim Jong-un Visit to China",
+    "U.S. BIS Extends Advanced-Computing Export Controls to Overseas Cloud & Data Centers",
+    "EU and CPTPP Launch Joint Supply Chain Early Warning Network",
+    "U.S. Intelligence Agencies Confirm Breach of Unclassified OSINT Analysis System",
+    "China-Linked Cluster Exploits VMware vCenter Zero-Day (CVE-2026-123890)",
+    "FinCEN Cuts Off Crypto Exchange MEXC Global Over Sanctions-Evasion Allegations",
+    "Bank of England & ECB Flag Systemic AI Financing and Vendor Concentration Risks",
+    "Iran Exploited Starlink in Strikes Against U.S. Forces, Sparking Friction at SpaceX",
+    "Pakistan Deploys Troops to Saudi Arabia Under Makkah Defense Alliance Amid Houthi Escalation",
+    "OPEC+ Agrees in Principle to Hold Q1 2027 Oil Output Targets Amid Middle East Disruptions",
+    "U.S. Black Friday Online Sales Hit Record $13.1 Billion as AI-Driven Retail Traffic Doubles",
+    "UK Department for Work and Pensions Confirms Deliberate Cyberattack Forcing Portal Outages",
+    "College Board Discloses Breach Linked to Autonomous AI Penetration-Testing Framework ARTEX",
+    "Canada Updates AML and Sanctions Regulatory Plan Under PCMLTFA and SEMA",
+    "EU Anti-Money Laundering Authority Opens Consultation on Outsourcing and CDD Reliance Guidelines",
+    "NATO Foreign Ministers Debate Intercepting Russian Missiles Over Ukraine as U.S. Warns Conflict Risks \"Metastasizing\"",
+    "U.S. Announces Turkey Agreed to Phase Out Russian S-400 Systems, Reopening Path to F-35 Program",
+    "U.S. Issues Joint Business-Risk Advisory on China Over Supply-Chain Exit Restrictions and Executive Exit Bans",
+    "Nvidia CEO Faces U.S. Senate Scrutiny Over China AI Chip Diversion and Counterintelligence Risks",
+    "Foxconn and Accenture Confirm Security Incidents After Ransomware Extortion Claims",
+    "CISA Enforces December 3 Patch Deadline for Actively Exploited Rejetto HFS Flaw (CVE-2026-61500)",
+    "U.S. Treasury and FinCEN Target UAE Branches of Pakistan's UBL Under Section 311 Over $775M Iran Shadow-Banking Network",
+    "EU AI Act Legacy Marking Grace Period Expires Under Article 50(2) Alongside Deepfake Prohibitions"
+  ],
+  "track_rotation": [
+    "Structured Analytic Techniques",
+    "OSINT and Digital Verification",
+    "Source and Human Tradecraft",
+    "Financial and Supply-Chain Investigation"
+  ],
+  "next_track_index": 3
+}
