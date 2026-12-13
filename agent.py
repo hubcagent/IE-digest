@@ -1,24 +1,29 @@
 """
-Strategic Intelligence & Investigation Method Agent
-Runs every 2 days via GitHub Actions, gathers 2 stories across 4 domains using
-Gemini + Google Search grounding, teaches 1 non-repeating intermediate
-investigation method, emails the digest via Gmail SMTP, and updates memory.json.
+Strategic Intelligence & Investigation Method Agent (100% Free Cloud Edition)
+Runs every 2 days via GitHub Actions:
+  1. Fetches live 48-hour news across 4 domains from curated RSS feeds.
+  2. Synthesizes 8 high-signal stories + 1 non-repeating intermediate
+     investigation method using GitHub Models (free via GITHUB_TOKEN).
+  3. Emails the formatted HTML digest via Gmail SMTP.
+  4. Updates memory.json so stories and methods never repeat.
 """
 
 from __future__ import annotations
 
 import datetime as dt
+import html
 import json
 import os
 import re
 import smtplib
+import urllib.request
 from email.mime.multipart import MIMEMultipart
 from email.mime.text import MIMEText
 from pathlib import Path
 
+import feedparser
 import markdown
-from google import genai
-from google.genai import types
+from openai import OpenAI
 
 BASE_DIR = Path(__file__).resolve().parent
 MEMORY_PATH = BASE_DIR / "memory.json"
@@ -35,6 +40,27 @@ DEFAULT_MEMORY = {
         "Financial and Supply-Chain Investigation",
     ],
     "next_track_index": 0,
+}
+
+DOMAIN_FEEDS: dict[str, list[str]] = {
+    "Geopolitics & Security": [
+        "https://news.google.com/rss/search?q=geopolitics+OR+defense+OR+NATO+OR+intelligence+when:2d&hl=en-US&gl=US&ceid=US:en",
+        "https://feeds.bbci.co.uk/news/world/rss.xml",
+        "https://www.aljazeera.com/xml/rss/all.xml",
+    ],
+    "Economic & Competitive Intelligence": [
+        "https://news.google.com/rss/search?q=sanctions+OR+%22export+controls%22+OR+%22supply+chain%22+OR+tariffs+when:2d&hl=en-US&gl=US&ceid=US:en",
+        "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100727362",
+    ],
+    "Cyber & OSINT": [
+        "https://feeds.feedburner.com/TheHackersNews",
+        "https://www.bleepingcomputer.com/feed/",
+        "https://www.cisa.gov/cybersecurity-advisories/all.xml",
+    ],
+    "Regulatory, Tech & Financial Crime": [
+        "https://news.google.com/rss/search?q=AML+OR+%22money+laundering%22+OR+OFAC+OR+FinCEN+OR+%22AI+Act%22+when:2d&hl=en-US&gl=US&ceid=US:en",
+        "https://techcrunch.com/feed/",
+    ],
 }
 
 EMAIL_CSS = """
@@ -82,35 +108,98 @@ def save_memory(memory: dict) -> None:
         f.write("\n")
 
 
-def build_prompt(memory: dict, today_iso: str) -> str:
+def clean_html(raw: str) -> str:
+    text = re.sub(r"<[^>]+>", " ", raw or "")
+    text = html.unescape(text)
+    return re.sub(r"\s+", " ", text).strip()
+
+
+def fetch_rss_news(max_per_domain: int = 8) -> dict[str, list[dict]]:
+    results: dict[str, list[dict]] = {}
+    headers = {"User-Agent": "StrategicIntelAgent/1.0"}
+
+    for domain, urls in DOMAIN_FEEDS.items():
+        items: list[dict] = []
+        seen_titles: set[str] = set()
+
+        for url in urls:
+            try:
+                req = urllib.request.Request(url, headers=headers)
+                with urllib.request.urlopen(req, timeout=15) as resp:
+                    feed = feedparser.parse(resp.read())
+            except Exception as exc:
+                print(f"Warning: failed to fetch {url}: {exc}")
+                continue
+
+            for entry in feed.entries[:6]:
+                title = clean_html(getattr(entry, "title", ""))
+                link = getattr(entry, "link", "").strip()
+                summary = clean_html(getattr(entry, "summary", ""))[:220]
+                published = getattr(entry, "published", "")
+
+                if not title or title.lower() in seen_titles:
+                    continue
+                seen_titles.add(title.lower())
+                items.append(
+                    {
+                        "title": title,
+                        "link": link,
+                        "summary": summary,
+                        "published": published,
+                    }
+                )
+                if len(items) >= max_per_domain:
+                    break
+            if len(items) >= max_per_domain:
+                break
+
+        results[domain] = items
+    return results
+
+
+def build_prompt(memory: dict, news_by_domain: dict[str, list[dict]], today_iso: str) -> str:
     tracks = memory["track_rotation"]
     track_idx = memory["next_track_index"] % len(tracks)
     current_track = tracks[track_idx]
     taught_methods = memory.get("taught_methods", [])
     recent_stories = memory.get("recent_stories", [])
 
+    news_blocks = []
+    for domain, items in news_by_domain.items():
+        lines = [f"### {domain}"]
+        for idx, it in enumerate(items, 1):
+            lines.append(
+                f"{idx}. {it['title']} ({it['published']})\n"
+                f"   Summary: {it['summary']}\n"
+                f"   URL: {it['link']}"
+            )
+        news_blocks.append("\n".join(lines))
+    news_text = "\n\n".join(news_blocks)
+
     return f"""You are a senior strategic intelligence analyst and tradecraft instructor.
 Today's date is {today_iso}.
 
-Use Google Search to gather the highest-signal strategic intelligence developments from the LAST 48 HOURS.
+Below are live news items fetched from RSS feeds over the last 48 hours:
 
-### Rules for Part 1: Strategic Intelligence Briefing (8 Stories Total)
-Select EXACTLY 2 distinct, high-impact stories for EACH of these 4 domains:
+{news_text}
+
+### Part 1: Strategic Intelligence Briefing (8 Stories Total)
+From the candidates above, select EXACTLY 2 distinct, highest-signal stories for EACH of these 4 domains:
 1. Geopolitics & Security (2 stories)
 2. Economic & Competitive Intelligence (2 stories)
 3. Cyber & OSINT (2 stories)
 4. Regulatory, Tech & Financial Crime (2 stories)
 
 Do NOT repeat any of these recently covered stories:
-{json.dumps(recent_stories, indent=2)}
+{json.dumps(recent_stories[-16:], indent=2)}
 
 For EACH story include:
 - **Headline**
-- **What Happened:** 2-3 crisp, factual sentences.
+- **What Happened:** 2-3 crisp, factual sentences grounded in the provided feed item.
 - **Strategic Implication ("So What?"):** 1-2 sentences on second-order effects, risks, or watchpoints.
-- **Source(s):** Direct Markdown links to reputable reporting.
+- **Source:** Use the exact URL provided above as a Markdown link.
 
-### Rules for Part 2: Investigation Method of the Day (1 Intermediate Lesson)
+### Part 2: Investigation Method of the Day (1 Intermediate Lesson)
 - Selected Track: **{current_track}**
 - Level: **Intermediate (practitioner-level tradecraft)**
 - Do NOT repeat any of these already-taught methods:
@@ -127,8 +216,8 @@ Structure the mini-lesson with:
 ### Output Format (Strict)
 1. First, write the complete, clean Markdown email digest starting with:
    `# Strategic Intelligence Digest — {today_iso}`
-2. At the VERY END of your response, append a machine-readable JSON block wrapped in
-   `<!-- METADATA_START -->` and `<!-- METADATA_END -->` using this exact schema:
+2. At the VERY END, append a machine-readable JSON block wrapped in
+   `<!-- METADATA_START -->` and `<!-- METADATA_END -->`:
 <!-- METADATA_START -->
 {{
   "method_name": "<exact name of the investigation method taught today>",
@@ -147,25 +236,34 @@ Structure the mini-lesson with:
 """
 
 
-def generate_digest(memory: dict, today_iso: str) -> tuple[str, dict]:
-    api_key = os.environ["GEMINI_API_KEY"]
-    model_name = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
+def generate_digest(
+    memory: dict, news_by_domain: dict[str, list[dict]], today_iso: str
+) -> tuple[str, dict]:
+    token = os.environ["GITHUB_TOKEN"]
+    model_name = os.environ.get("MODEL_NAME", "openai/gpt-4o-mini")
 
-    client = genai.Client(api_key=api_key)
-    prompt = build_prompt(memory, today_iso)
+    client = OpenAI(
+        base_url="https://models.github.ai/inference",
+        api_key=token,
+    )
+    prompt = build_prompt(memory, news_by_domain, today_iso)
 
-    response = client.models.generate_content(
+    response = client.chat.completions.create(
         model=model_name,
-        contents=prompt,
-        config=types.GenerateContentConfig(
-            tools=[types.Tool(google_search=types.GoogleSearch())],
-            temperature=0.3,
-        ),
+        messages=[
+            {
+                "role": "system",
+                "content": "You are a senior strategic intelligence analyst and tradecraft instructor.",
+            },
+            {"role": "user", "content": prompt},
+        ],
+        temperature=0.3,
+        max_tokens=3500,
     )
 
-    raw_text = (response.text or "").strip()
+    raw_text = (response.choices[0].message.content or "").strip()
     if not raw_text:
-        raise RuntimeError("Gemini returned an empty response.")
+        raise RuntimeError("Model returned an empty response.")
 
     metadata = {"method_name": None, "story_headlines": []}
     match = re.search(
@@ -219,7 +317,11 @@ def main() -> None:
     today_iso = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d")
     memory = load_memory()
 
-    digest_md, metadata = generate_digest(memory, today_iso)
+    print("Fetching live RSS news feeds...")
+    news_by_domain = fetch_rss_news(max_per_domain=8)
+
+    print("Generating digest with GitHub Models...")
+    digest_md, metadata = generate_digest(memory, news_by_domain, today_iso)
     LATEST_DIGEST_PATH.write_text(digest_md + "\n", encoding="utf-8")
 
     subject = f"Strategic Intel Digest - {today_iso}"
