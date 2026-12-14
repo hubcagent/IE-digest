@@ -239,7 +239,7 @@ Structure the mini-lesson with:
 def generate_digest(
     memory: dict, news_by_domain: dict[str, list[dict]], today_iso: str
 ) -> tuple[str, dict]:
-        api_key = os.environ["GROQ_API_KEY"]
+    api_key = os.environ["GROQ_API_KEY"]
     base_url = os.environ.get("LLM_BASE_URL", "https://api.groq.com/openai/v1")
     model_name = os.environ.get("MODEL_NAME", "llama-3.3-70b-versatile")
 
