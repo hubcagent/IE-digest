@@ -29,8 +29,8 @@ jobs:
 
       - name: Run Strategic Intelligence Agent
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          MODEL_NAME: openai/gpt-4o-mini
+                    GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          MODEL_NAME: llama-3.3-70b-versatile
           SMTP_USER: ${{ secrets.SMTP_USER }}
           SMTP_APP_PASSWORD: ${{ secrets.SMTP_APP_PASSWORD }}
           RECIPIENT_EMAIL: ${{ secrets.RECIPIENT_EMAIL }}
