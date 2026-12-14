@@ -239,12 +239,13 @@ Structure the mini-lesson with:
 def generate_digest(
     memory: dict, news_by_domain: dict[str, list[dict]], today_iso: str
 ) -> tuple[str, dict]:
-    token = os.environ["GITHUB_TOKEN"]
-    model_name = os.environ.get("MODEL_NAME", "openai/gpt-4o-mini")
+        api_key = os.environ["GROQ_API_KEY"]
+    base_url = os.environ.get("LLM_BASE_URL", "https://api.groq.com/openai/v1")
+    model_name = os.environ.get("MODEL_NAME", "llama-3.3-70b-versatile")
 
     client = OpenAI(
-        base_url="https://models.github.ai/inference",
-        api_key=token,
+        base_url=base_url,
+        api_key=api_key,
     )
     prompt = build_prompt(memory, news_by_domain, today_iso)
 
