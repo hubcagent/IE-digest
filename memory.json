@@ -3,17 +3,10 @@
   "taught_methods": [
     "Analysis of Competing Hypotheses (ACH)",
     "Infrastructure Pivoting via Certificate Transparency & Passive DNS Correlation",
-    "Source Placement-Access-Motivation (PAM) Profiling & Sub-Source Chain Auditing"
+    "Source Placement-Access-Motivation (PAM) Profiling & Sub-Source Chain Auditing",
+    "Key Assumptions Check (KAC)"
   ],
   "recent_stories": [
-    "Russian Intelligence Services Sustain Below-Threshold Sabotage Across European Infrastructure",
-    "Border Indicators Point to Potential Kim Jong-un Visit to China",
-    "U.S. BIS Extends Advanced-Computing Export Controls to Overseas Cloud & Data Centers",
-    "EU and CPTPP Launch Joint Supply Chain Early Warning Network",
-    "U.S. Intelligence Agencies Confirm Breach of Unclassified OSINT Analysis System",
-    "China-Linked Cluster Exploits VMware vCenter Zero-Day (CVE-2026-123890)",
-    "FinCEN Cuts Off Crypto Exchange MEXC Global Over Sanctions-Evasion Allegations",
-    "Bank of England & ECB Flag Systemic AI Financing and Vendor Concentration Risks",
     "Iran Exploited Starlink in Strikes Against U.S. Forces, Sparking Friction at SpaceX",
     "Pakistan Deploys Troops to Saudi Arabia Under Makkah Defense Alliance Amid Houthi Escalation",
     "OPEC+ Agrees in Principle to Hold Q1 2027 Oil Output Targets Amid Middle East Disruptions",
@@ -29,7 +22,15 @@
     "Foxconn and Accenture Confirm Security Incidents After Ransomware Extortion Claims",
     "CISA Enforces December 3 Patch Deadline for Actively Exploited Rejetto HFS Flaw (CVE-2026-61500)",
     "U.S. Treasury and FinCEN Target UAE Branches of Pakistan's UBL Under Section 311 Over $775M Iran Shadow-Banking Network",
-    "EU AI Act Legacy Marking Grace Period Expires Under Article 50(2) Alongside Deepfake Prohibitions"
+    "EU AI Act Legacy Marking Grace Period Expires Under Article 50(2) Alongside Deepfake Prohibitions",
+    "Opinion | Will NATO Intercept Putin’s Missiles? – WSJ",
+    "Scoop: Saudi defense minister to meet Trump, urge de‑escalation in Iran – Axios",
+    "Vietnam to cut tariffs on US industrial goods to zero, US trade chief says – Reuters",
+    "Greer waves off concern about China retaliation with export controls – The Hill",
+    "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory – The Hacker News",
+    "China‑Linked Hackers Use Nepal‑Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200 – The Hacker News",
+    "In 2027, Apple could launch smart glasses and so many iPhones – TechCrunch",
+    "The best apps to make new friends right now – TechCrunch"
   ],
   "track_rotation": [
     "Structured Analytic Techniques",
@@ -37,5 +38,5 @@
     "Source and Human Tradecraft",
     "Financial and Supply-Chain Investigation"
   ],
-  "next_track_index": 0
+  "next_track_index": 1
 }
