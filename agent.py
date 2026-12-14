@@ -214,9 +214,10 @@ Structure the mini-lesson with:
 - **Tools / Further Reading** (1-2 trusted references)
 
 ### Output Format (Strict)
-1. First, write the complete, clean Markdown email digest starting with:
+1. Do NOT use Markdown tables — use clean headings (`##`, `###`) and bullet points so the email renders cleanly in Gmail on desktop and mobile.
+2. First, write the complete, clean Markdown email digest starting with:
    `# Strategic Intelligence Digest — {today_iso}`
-2. At the VERY END, append a machine-readable JSON block wrapped in
+3. At the VERY END, append a machine-readable JSON block wrapped in
    `<!-- METADATA_START -->` and `<!-- METADATA_END -->`:
 <!-- METADATA_START -->
 {{
@@ -283,7 +284,7 @@ def generate_digest(
             {"role": "user", "content": prompt},
         ],
         temperature=0.3,
-        max_tokens=3500,
+        max_tokens=8000,
     )
 
     if isinstance(response, str):
