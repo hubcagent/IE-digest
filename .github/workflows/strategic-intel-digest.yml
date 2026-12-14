@@ -28,7 +28,7 @@ jobs:
         run: pip install -r requirements.txt
       - name: Run Strategic Intelligence Agent
         env:
-                    GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           MODEL_NAME: llama-3.3-70b-versatile
           SMTP_USER: ${{ secrets.SMTP_USER }}
           SMTP_APP_PASSWORD: ${{ secrets.SMTP_APP_PASSWORD }}
