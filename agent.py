@@ -236,17 +236,41 @@ Structure the mini-lesson with:
 """
 
 
+def pick_available_model(client: OpenAI, preferred: str) -> str:
+    try:
+        available = [m.id for m in client.models.list().data]
+    except Exception:
+        return preferred
+
+    if preferred in available:
+        return preferred
+
+    skip_terms = ("whisper", "guard", "tts", "embed", "moderation", "safeguard", "orpheus")
+    chat_models = [m for m in available if not any(t in m.lower() for t in skip_terms)]
+    for candidate in (
+        "openai/gpt-oss-120b",
+        "llama-3.3-70b-versatile",
+        "openai/gpt-oss-20b",
+        "llama-3.1-8b-instant",
+    ):
+        if candidate in chat_models:
+            return candidate
+    return chat_models[0] if chat_models else preferred
+
+
 def generate_digest(
     memory: dict, news_by_domain: dict[str, list[dict]], today_iso: str
 ) -> tuple[str, dict]:
     api_key = os.environ["GROQ_API_KEY"]
     base_url = os.environ.get("LLM_BASE_URL", "https://api.groq.com/openai/v1")
-    model_name = os.environ.get("MODEL_NAME", "llama-3.3-70b-versatile")
+    requested_model = os.environ.get("MODEL_NAME", "openai/gpt-oss-120b")
 
     client = OpenAI(
         base_url=base_url,
         api_key=api_key,
     )
+    model_name = pick_available_model(client, requested_model)
+    print(f"Using model: {model_name}")
     prompt = build_prompt(memory, news_by_domain, today_iso)
 
     response = client.chat.completions.create(
@@ -261,6 +285,9 @@ def generate_digest(
         temperature=0.3,
         max_tokens=3500,
     )
+
+    if isinstance(response, str):
+        raise RuntimeError(f"Unexpected non-JSON response from LLM endpoint: {response[:300]}")
 
     raw_text = (response.choices[0].message.content or "").strip()
     if not raw_text:
