@@ -1,20 +1,13 @@
 {
-  "last_run": "2026-12-14",
+  "last_run": "2026-12-15",
   "taught_methods": [
     "Analysis of Competing Hypotheses (ACH)",
     "Infrastructure Pivoting via Certificate Transparency & Passive DNS Correlation",
     "Source Placement-Access-Motivation (PAM) Profiling & Sub-Source Chain Auditing",
-    "Key Assumptions Check (KAC)"
+    "Key Assumptions Check (KAC)",
+    "Reverse-Image-Search Corroboration (RISC)"
   ],
   "recent_stories": [
-    "Iran Exploited Starlink in Strikes Against U.S. Forces, Sparking Friction at SpaceX",
-    "Pakistan Deploys Troops to Saudi Arabia Under Makkah Defense Alliance Amid Houthi Escalation",
-    "OPEC+ Agrees in Principle to Hold Q1 2027 Oil Output Targets Amid Middle East Disruptions",
-    "U.S. Black Friday Online Sales Hit Record $13.1 Billion as AI-Driven Retail Traffic Doubles",
-    "UK Department for Work and Pensions Confirms Deliberate Cyberattack Forcing Portal Outages",
-    "College Board Discloses Breach Linked to Autonomous AI Penetration-Testing Framework ARTEX",
-    "Canada Updates AML and Sanctions Regulatory Plan Under PCMLTFA and SEMA",
-    "EU Anti-Money Laundering Authority Opens Consultation on Outsourcing and CDD Reliance Guidelines",
     "NATO Foreign Ministers Debate Intercepting Russian Missiles Over Ukraine as U.S. Warns Conflict Risks \"Metastasizing\"",
     "U.S. Announces Turkey Agreed to Phase Out Russian S-400 Systems, Reopening Path to F-35 Program",
     "U.S. Issues Joint Business-Risk Advisory on China Over Supply-Chain Exit Restrictions and Executive Exit Bans",
@@ -30,7 +23,15 @@
     "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory – The Hacker News",
     "China‑Linked Hackers Use Nepal‑Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200 – The Hacker News",
     "In 2027, Apple could launch smart glasses and so many iPhones – TechCrunch",
-    "The best apps to make new friends right now – TechCrunch"
+    "The best apps to make new friends right now – TechCrunch",
+    "NATO Must Become More European To Remain Transatlantic",
+    "Trump says “it takes two to tango” to end war in Ukraine after Putin addresses G20",
+    "Xi, Trump split on tariffs ahead of trade talks at G20 summit",
+    "Trump touts $500 billion India trade deal as “one of the biggest ever.” Here are 3 big takeaways",
+    "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
+    "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
+    "BIS significantly eases Syria export controls, moves Syria to Country Group B",
+    "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build‑out"
   ],
   "track_rotation": [
     "Structured Analytic Techniques",
@@ -38,5 +39,5 @@
     "Source and Human Tradecraft",
     "Financial and Supply-Chain Investigation"
   ],
-  "next_track_index": 1
+  "next_track_index": 2
 }

@@ -1,156 +1,117 @@
-# Strategic Intelligence Digest — 2026-12-14  
+# Strategic Intelligence Digest — 2026-12-15  
 
 ---
 
 ## Geopolitics & Security  
 
-### 1. Opinion | Will NATO Intercept Putin’s Missiles? – WSJ  
-**What Happened:**  
-- The Wall Street Journal published an opinion piece examining whether NATO has the technical and political capacity to intercept Russian ballistic missiles launched toward Ukraine.  
-- It outlines current NATO air‑defence gaps, the status of the European Phased Adaptive Approach, and the political hesitancy among member states to engage directly.  
+### 1. NATO Must Become More European To Remain Transatlantic  
+**What Happened:**  Atlantik‑Brücke published an op‑ed arguing that NATO’s long‑term relevance depends on deepening European political and defence integration, warning that a U.S.–centric model is losing legitimacy. The piece cites recent budget shortfalls and divergent threat perceptions among members.  
+**So What?:**  If European capitals act on this call, we could see a shift of resources and decision‑making toward EU‑led initiatives, potentially complicating U.S. influence and creating new coordination challenges for transatlantic security planning. Watch for policy papers, joint exercises, and budget reallocations in the coming months.  
+**Source:** [https://news.google.com/rss/articles/CBMikgFBVV95cUxONkVkU1F3YmFFNXBQWlV5c2J4NkZFV29UeEtPMTdIdFJDUFRJQndYN3owdFZNMXJINXRjcC1RUEVLSzJSQk9pYjJXRkhkaEM3MVhTUkp0XzZtRmZ1d3E4cXBKbXQ2NnMzd1lpcEEtYXZnYmF2Q0xRaGxUQ2gzOTI3WS1GWFcwWTZlX3JmQzhZVjFxUQ?oc=5](https://news.google.com/rss/articles/CBMikgFBVV95cUxONkVkU1F3YmFFNXBQWlV5c2J4NkZFV29UeEtPMTdIdFJDUFRJQndYN3owdFZNMXJINXRjcC1RUEVLSzJSQk9pYjJXRkhkaEM3MVhTUkp0XzZtRmZ1d3E4cXBKbXQ2NnMzd1lpcEEtYXZnYmF2Q0xRaGxUQ2gzOTI3WS1GWFcwWTZlX3JmQzhZVjFxUQ?oc=5)
 
-**Strategic Implication (“So What?”):**  
-- If NATO signals a willingness to intercept, it could raise the risk of direct NATO‑Russia confrontation, forcing Moscow to adjust its missile strategy or accelerate escalation.  
-- Conversely, a lack of capability may embolden Russian missile use, increasing civilian casualties and destabilizing the European security environment.  
-
-**Source:** [WSJ article](https://news.google.com/rss/articles/CBMifEFVX3lxTE5UUXFhNG51S24zR1Fyc3ViQ19pRWo3SklKZG9PMjQzdUFJcjFhN1YwaFRGVXM0RzlKY040S1NaZHVMMnN0a3hTak14RjdWWlduX01ycktPdUVhXzZjT3g3b2czX2dQNnVneE9EY0ZzZHlJTlZQV291dUtmcXA?oc=5)
-
----
-
-### 2. Scoop: Saudi defense minister to meet Trump, urge de‑escalation in Iran – Axios  
-**What Happened:**  
-- Saudi Arabia’s defense minister is scheduled to meet former U.S. President Donald Trump in Washington to discuss regional security.  
-- The agenda centers on urging de‑escalation of tensions with Iran, including possible diplomatic channels and confidence‑building measures.  
-
-**Strategic Implication (“So What?”):**  
-- A high‑level Saudi‑U.S. dialogue could reshape the Riyadh‑Tehran calculus, potentially opening a back‑channel that reduces proxy conflicts in Yemen and the Gulf.  
-- However, the meeting may also signal to Iran that Saudi Arabia is seeking U.S. backing, possibly hardening Tehran’s stance if perceived as a containment effort.  
-
-**Source:** [Axios article](https://news.google.com/rss/articles/CBMijAFBVV95cUxOdUNNMmZCNXo5WTE1RWMxREJkUVN0QUV5YUJHSW1haFVKMU9ZWUt0N1lZY1lsWnpFYkxJNHlHaHBjV1p2RlN2T0dEYVFGZEJtazNsazluVDVKQm42NllYcnVhSDZpNFlya0JGRDZ3UEhlUDBFNFJIakE5TnB3SHFDNkFPdmtRcHdLQjJoUA?oc=5)
+### 2. Trump says “it takes two to tango” to end war in Ukraine after Putin addresses G20  
+**What Happened:**  At the G20 summit in Miami, President Trump pushed back against European criticism of Russian President Vladimir Putin, stating that a negotiated settlement requires both Kyiv and Moscow to compromise. He framed the U.S. stance as “facilitating dialogue” rather than supplying additional lethal aid.  
+**So What?:**  The rhetoric may signal a softening of U.S. support for Ukraine, emboldening Russian diplomatic leverage and prompting NATO allies to reassess their own commitments. Monitor subsequent U.S. arms export decisions and any shifts in NATO’s collective statements.  
+**Source:** [https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss)
 
 ---
 
 ## Economic & Competitive Intelligence  
 
-### 1. Vietnam to cut tariffs on US industrial goods to zero, US trade chief says – Reuters  
-**What Happened:**  
-- Vietnam announced it will eliminate tariffs on a broad range of U.S. industrial products, bringing them to zero percent.  
-- The move is part of a bilateral trade push to deepen economic ties and attract U.S. manufacturing investment.  
+### 3. Xi, Trump split on tariffs ahead of trade talks at G20 summit  
+**What Happened:**  Reuters reported a public disagreement between Chinese President Xi Jinping and U.S. President Trump over tariff levels as the G20 summit approached. Xi warned that excessive U.S. tariffs would harm global supply chains, while Trump insisted on maintaining pressure to protect American industries.  
+**So What?:**  The clash underscores rising trade friction that could spill into sectors like semiconductors, automotive, and agriculture. Companies should prepare for possible tariff escalations and explore alternative sourcing or hedging strategies.  
+**Source:** [https://news.google.com/rss/articles/CBMimAFBVV95cUxNd3RibGlMTGc1UEpsbVJobDRrcWFjRWF5ZlBZdlV0aGdLcW5qc3RQUFJSMnVlWmdEaTZKelN6YUpqbFVDWmQ1VlY0ajNGbXpnbDF1TV85M0E1OVFGODRzc1dRS2c5YzI4VHI1a1NSVTJYeTlxVnJ1X1VqNThYdldKc0lGaURlUWFCV0xBT0k0V1ZfMXdvZFpFSw?oc=5](https://news.google.com/rss/articles/CBMimAFBVV95cUxNd3RibGlMTGc1UEpsbVJobDRrcWFjRWF5ZlBZdlV0aGdLcW5qc3RQUFJSMnVlWmdEaTZKelN6YUpqbFVDWmQ1VlY0ajNGbXpnbDF1TV85M0E1OVFGODRzc1dRS2c5YzI4VHI1a1NSVTJYeTlxVnJ1X1VqNThYdldKc0lGaURlUWFCV0xBT0k0V1ZfMXdvZFpFSw?oc=5)
 
-**Strategic Implication (“So What?”):**  
-- Zero tariffs could accelerate U.S. supply‑chain relocation to Vietnam, reshaping regional manufacturing dynamics and reducing dependence on China.  
-- The policy may pressure other ASEAN members to offer similar incentives, intensifying competition for U.S. export markets.  
-
-**Source:** [Reuters article](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNY3Fra2lfZkx4YU5Ub3JwNUIwSDhMXzhFR1dTYkc5cC1tWnBQWUkzcHFxclcyVUt5azhTTXdOdGpJQkpPMXBTLTFiak5HYmlTM1lmanZkSGhaMkxuZHJEaFBHZEUxMTB2bG1PdGJha3YtZ0FVQ2NjSnFYQVdxclFXSG9yMTN3M19UNTdncFV6RzVwUVhEOWZaWnl4WXBqbEZ6MmRHODlsNmFhblFoaUVudDk3WGExd1lrdGRR?oc=5)
-
----
-
-### 2. Greer waves off concern about China retaliation with export controls – The Hill  
-**What Happened:**  
-- U.S. Trade Representative Katherine Tai (referred to as “Greer” in the article) dismissed worries that China would respond to U.S. export‑control measures with reciprocal restrictions.  
-- She emphasized that the U.S. will continue to enforce controls on advanced semiconductor equipment and AI chips targeting Chinese firms.  
-
-**Strategic Implication (“So What?”):**  
-- Downplaying retaliation may embolden the U.S. to tighten export regimes, further constraining China’s high‑tech sector and widening the technology gap.  
-- If China does retaliate despite the rhetoric, U.S. firms could face supply‑chain disruptions, especially in rare earths and other critical materials.  
-
-**Source:** [The Hill article](https://news.google.com/rss/articles/CBMie0FVX3lxTE5yc0x0R3NVV3FMUVhUa09zNkhCSjlNV0U0RlAtVWVHZUtfbG5zalBwYUtVdTdPQWx1eGJVcV9iTmc5ZDNQdWxyUE5Oc2FiOGMwam4tS0JlQXFPcDdHOGdOUG9RRTBmcFA2cU11NHRkV1pMazNBQlNrUDdzc9IBgAFBVV95cUxOd1VDaXZZdE14SHVyQjVMMmJkZDJiN1VLWFo2V0ZsVzdlTDJtT29ndUpheHpoYS1ocXJuN0xPalBTWFBvclFJdWdWdGFOR0dCN1hDSUVVQ3B4OVIxWVd5SEF6TzNYTXhGd20zS1RTbXplX0Y2QjdidVJHOXFfZlpVMg?oc=5)
+### 4. Trump touts $500 billion India trade deal as “one of the biggest ever.” Here are 3 big takeaways  
+**What Happened:**  CNBC highlighted the announcement of a $500 billion bilateral trade agreement between the United States and India, emphasizing tariff reductions, expanded market access for U.S. agriculture, aerospace, and defense, and a pledge to streamline regulatory barriers.  
+**So What?:**  The scale of the deal could reshape supply‑chain dynamics in the Indo‑Pacific, boost U.S. export volumes, and deepen strategic alignment against China. Companies should assess new entry points in Indian markets and anticipate competitive pressures from Indian firms expanding into the U.S.  
+**Source:** [https://www.cnbc.com/2026/12/15/india-us-trade-g20-trump-modi.html](https://www.cnbc.com/2026/12/15/india-us-trade-g20-trump-modi.html)
 
 ---
 
 ## Cyber & OSINT  
 
-### 1. Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory – The Hacker News  
-**What Happened:**  
-- Microsoft disclosed a new Windows backdoor, “ShadowWraith,” linked to Russia’s Turla espionage group.  
-- The malware can receive C# source code from operators, compile it on‑the‑fly, and execute it entirely in memory, evading many traditional detection tools.  
+### 5. Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication  
+**What Happened:**  The Hacker News disclosed a vulnerability in Microsoft 365 that allowed threat actors to impersonate more than 100 well‑known brands (e.g., GitHub, Cisco, Accenture) and bypass DMARC/SPF/DKIM checks, enabling large‑scale phishing campaigns. Microsoft released an emergency advisory and patches.  
+**So What?:**  Organizations using Microsoft 365 must urgently apply the fix and review email‑authentication logs for anomalous spoofed traffic. The incident demonstrates the risk of supply‑chain‑level abuse of cloud productivity suites.  
+**Source:** [https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html](https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html)
 
-**Strategic Implication (“So What?”):**  
-- The in‑memory compilation technique raises the bar for endpoint detection, requiring defenders to adopt behavioral and memory‑analysis solutions.  
-- Attribution to Turla suggests continued state‑sponsored targeting of government and critical‑infrastructure entities in Europe and NATO states.  
-
-**Source:** [The Hacker News article](https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html)
-
----
-
-### 2. China‑Linked Hackers Use Nepal‑Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200 – The Hacker News  
-**What Happened:**  
-- A threat actor with ties to China leveraged humanitarian “flood relief” lures from the August 2026 Nepal‑Tibet floods to spear‑phish Tibetan NGOs and diaspora groups.  
-- The campaign delivered the Sliver implant, a modular, open‑source post‑exploitation framework, to more than 200 victims.  
-
-**Strategic Implication (“So What?”):**  
-- The use of disaster‑relief narratives demonstrates a sophisticated social‑engineering playbook that can be replicated against other crisis‑prone regions.  
-- Successful compromise of Tibetan organizations could provide Beijing with intelligence on dissident networks and amplify influence operations.  
-
-**Source:** [The Hacker News article](https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html)
+### 6. Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown  
+**What Happened:**  An international law‑enforcement operation named “Dystopia” dismantled the infrastructure of the Akira ransomware gang, confiscating more than 300 servers, dozens of domains, and €3 million in cryptocurrency proceeds. The takedown disrupted ongoing extortion campaigns targeting hospitals and manufacturing firms.  
+**So What?:**  While the immediate threat is reduced, ransomware actors may migrate to more resilient, decentralized platforms. Enterprises should continue to harden backups, monitor for re‑branding of Akira affiliates, and track emerging ransomware‑as‑a‑service ecosystems.  
+**Source:** [https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html](https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html)
 
 ---
 
 ## Regulatory, Tech & Financial Crime  
 
-### 1. In 2027, Apple could launch smart glasses and so many iPhones – TechCrunch  
-**What Happened:**  
-- TechCrunch reports that Apple is planning a major product wave for 2027, including the debut of AR smart glasses and an unprecedented number of new iPhone models.  
-- The article cites supply‑chain sources indicating early silicon design work and a push to integrate custom AI accelerators.  
+### 7. BIS significantly eases Syria export controls, moves Syria to Country Group B  
+**What Happened:**  Nixon Peabody reported that the U.S. Bureau of Industry and Security (BIS) re‑classified Syria from Country Group C to Group B, substantially loosening export‑control restrictions on dual‑use items and technology. The change follows diplomatic outreach and a modest de‑escalation of Syrian‑U.S. tensions.  
+**So What?:**  U.S. firms can now consider exporting a broader range of equipment to Syrian entities, raising compliance‑risk considerations and potential secondary‑use concerns. Companies should update their licensing matrices and conduct enhanced end‑user vetting.  
+**Source:** [https://news.google.com/rss/articles/CBMizAFBVV95cUxPdlBzOG5qcnRhQlJnc1BHdllqRFFHemJEMnpCeG15Z3FHQThyOVlWZzZycXJISFdEdThVQ2w5czNyVnltNkRGc2lmS2dTdThSbV9RanJvSFN1THZiWEdJVG5ES0lDOVNaUFpLNzEzZEpQbmZHVjhPZE9UZEZGTEVZNUpub0R1bkwtQjFBNlliWmk1bXdfR2duM0NOYzNQdlE0S01OWU5jYTdVVVpjbTBteHVXMHpEYVk5a0tKbDVTdkExVlVEV1ZFLS1jZno?oc=5](https://news.google.com/rss/articles/CBMizAFBVV95cUxPdlBzOG5qcnRhQlJnc1BHdllqRFFHemJEMnpCeG15Z3FHQThyOVlWZzZycXJISFdEdThVQ2w5czNyVnltNkRGc2lmS2dTdThSbV9RanJvSFN1THZiWEdJVG5ES0lDOVNaUFpLNzEzZEpQbmZHVjhPZE9UZEZGTEVZNUpub0R1bkwtQjFBNlliWmk1bXdfR2duM0NOYzNQdlE0S01OWU5jYTdVVVpjbTBteHVXMHpEYVk5a0tKbDVTdkExVlVEV1ZFLS1jZno?oc=5)
 
-**Strategic Implication (“So What?”):**  
-- A successful smart‑glasses launch could accelerate consumer‑grade AR adoption, reshaping mobile advertising, enterprise workflows, and data‑privacy debates.  
-- Competitors (e.g., Meta, Google) will face heightened pressure to accelerate their own hardware roadmaps, potentially spurring a new wave of patent litigation.  
-
-**Source:** [TechCrunch article](https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/)
-
----
-
-### 2. The best apps to make new friends right now – TechCrunch  
-**What Happened:**  
-- TechCrunch compiled a list of emerging social‑discovery apps that help users meet new friends, highlighting platforms such as BFF, Timeleft, and others focused on niche interests.  
-- The piece notes rapid user‑growth metrics and discusses data‑privacy practices, especially around location sharing.  
-
-**Strategic Implication (“So What?”):**  
-- The proliferation of friend‑making apps expands the digital social fabric, offering new vectors for influence operations, targeted advertising, and data‑harvesting.  
-- Regulators may soon scrutinize these platforms for compliance with emerging privacy frameworks (e.g., EU Digital Services Act, U.S. state privacy laws).  
-
-**Source:** [TechCrunch article](https://techcrunch.com/2026/12/13/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help/)
+### 8. Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build‑out  
+**What Happened:**  TechCrunch reported Oracle’s CEO asserting that the company’s AI initiatives are “fully funded” through 2030, despite a broader market slowdown and skepticism about AI spending. Oracle highlighted recent cloud‑AI contracts and a roadmap for integrating generative AI across its SaaS suite.  
+**So What?:**  Oracle’s confidence may attract enterprise customers seeking long‑term AI commitments, but investors should watch for capital‑allocation efficiency and potential over‑extension in a competitive AI‑cloud market. Competitors may need to differentiate on pricing or vertical‑specific AI solutions.  
+**Source:** [https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/](https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/)
 
 ---
 
-## Investigation Method of the Day – Structured Analytic Techniques  
+## Investigation Method of the Day – OSINT and Digital Verification (Intermediate)
 
 ### Method Name & Track  
-**Key Assumptions Check (KAC) – Structured Analytic Techniques (Intermediate)**  
+**Reverse‑Image‑Search Corroboration (RISC) – OSINT & Digital Verification**
 
 ### When to Use It  
-- Early in an analysis when you need to surface and test the foundational premises that drive your conclusions.  
-- Particularly useful for geopolitical forecasts, policy impact studies, or any assessment where hidden assumptions could skew outcomes.  
+- When you have a visual asset (photo, screenshot, logo, meme) that could be used to mislead or to attribute an event.  
+- To verify the provenance of images circulating on social media, forums, or in intelligence reports.  
+- Particularly useful in disinformation campaigns, attribution of weapon use, or confirming the location/time of a claimed incident.
 
 ### Step‑by‑Step Workflow  
 
-1. **Identify the Core Judgment** – Write the primary conclusion or hypothesis you are evaluating (e.g., “NATO will intercept Russian missiles”).  
-2. **List Underlying Assumptions** – Brainstorm every premise that must hold true for the judgment to be valid (political will, technical capability, legal authority, etc.).  
-3. **Classify Assumptions** – Tag each as *Critical* (if false, the judgment collapses) or *Supporting* (adds confidence but not essential).  
-4. **Gather Evidence** – For each assumption, collect open‑source, classified, or expert‑interview data that confirms or challenges it.  
-5. **Rate Confidence** – Assign a confidence level (High/Medium/Low) based on the evidence weight. Document any gaps.  
-6. **Re‑assess the Judgment** – If any *Critical* assumption is low‑confidence, either qualify the original judgment or develop alternative scenarios.  
+1. **Collect the Original File**  
+   - Save the image in its highest‑resolution form (preferably the original file, not a compressed thumbnail).  
+   - Record the hash (SHA‑256) for later reference.
+
+2. **Run a Multi‑Engine Reverse Search**  
+   - Use at least three independent services (e.g., Google Images, TinEye, Yandex).  
+   - Capture the top 10 results from each, noting URLs, timestamps, and any metadata displayed.
+
+3. **Extract Embedded Metadata**  
+   - Run ExifTool or a similar utility on the file.  
+   - Document camera make/model, GPS coordinates, creation date, and any software signatures.
+
+4. **Cross‑Reference Contextual Clues**  
+   - Compare the visual elements (landmarks, signage, weather) with open‑source maps (Google Earth, OpenStreetMap).  
+   - Look for matching textual overlays or watermarks that appear in multiple sources.
+
+5. **Assess Consistency & Assign Confidence**  
+   - If the majority of sources point to the same origin (date, location, publisher) and metadata aligns, assign **High** confidence.  
+   - Divergent dates or locations → **Medium**; no corroborating sources → **Low** (possible manipulation).
 
 ### Mini Case Example  
-- **Scenario:** An analyst is assessing whether Vietnam’s zero‑tariff policy will attract $10 bn of U.S. manufacturing investment by 2028.  
-- **Core Judgment:** “Vietnam will secure $10 bn of new U.S. manufacturing investment.”  
-- **Key Assumptions:**  
-  1. U.S. firms view Vietnam as a politically stable location. *(Critical)*  
-  2. Supply‑chain disruptions in China persist through 2027. *(Supporting)*  
-  3. Vietnam’s labor costs remain competitive relative to Southeast Asian peers. *(Critical)*  
-- **Evidence Gathering:** Review World Bank governance scores, recent Chinese factory closures, and Vietnam labor market reports.  
-- **Confidence Rating:** Assumption 1 – Medium (some political risk); Assumption 3 – High (current data).  
-- **Re‑assessment:** Because Assumption 1 is only medium, the analyst adds a conditional clause: “provided political stability is maintained, Vietnam could attract $10 bn.”  
+*Scenario:* An activist group posts a photo claiming it shows a new Russian S‑300 system deployed in eastern Ukraine.  
+
+- **Step 1:** Download the image, compute SHA‑256.  
+- **Step 2:** Reverse‑search; Google returns a 2022 Russian parade photo, TinEye shows the same image on a Russian defense‑industry site, Yandex finds a 2023 Ukrainian news article with a different missile system.  
+- **Step 3:** ExifTool reveals no GPS data, but the file was edited in Photoshop (software tag).  
+- **Step 4:** Visual inspection finds a distinctive banner with a 2022 date stamp.  
+- **Step 5:** Confidence is **Low** – the image is likely repurposed from older material, not current deployment.
 
 ### 10‑Minute Practice Drill  
-1. Choose a current headline from today’s digest (e.g., “Apple could launch smart glasses”).  
-2. Write the core judgment you might need to support (e.g., “Apple’s smart‑glasses will achieve >10 % market share in 2028”).  
-3. List at least five assumptions, flag the critical ones, and assign a confidence level based on what you know.  
-4. Identify one assumption you have the least evidence for and note a concrete source you could check tomorrow (e.g., IDC market forecasts).  
+
+1. Open your browser and go to a recent “breaking news” tweet that includes a photo of a protest.  
+2. Save the image, compute its SHA‑256 (use an online hash generator).  
+3. Perform reverse‑image searches on Google, TinEye, and Yandex.  
+4. Note the earliest appearance of the image and any differing captions.  
+5. Write a brief 2‑sentence assessment of the image’s authenticity and the confidence level you would assign.  
+
+*Goal:* Complete the entire workflow within ten minutes to internalize the rapid‑verification cadence required in time‑critical intelligence.
 
 ### Tools / Further Reading  
-- **Software:** *Microsoft OneNote* or *Evernote* templates for KAC worksheets; *Jupyter Notebook* for documenting evidence and confidence scores.  
-- **Reference:** *“Structured Analytic Techniques for Intelligence Analysis”* – Chapter 4, CIA’s Center for the Study of Intelligence (available via the CIA’s public library).  
+
+- **ExifTool** – command‑line utility for extracting and editing metadata.  
+- **“Verification Handbook”** – NATO’s open‑source guide on digital verification (PDF, 2024).  
 
 ---
