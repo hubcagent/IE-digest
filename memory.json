@@ -1,21 +1,14 @@
 {
-  "last_run": "2026-12-15",
+  "last_run": "2026-12-17",
   "taught_methods": [
     "Analysis of Competing Hypotheses (ACH)",
     "Infrastructure Pivoting via Certificate Transparency & Passive DNS Correlation",
     "Source Placement-Access-Motivation (PAM) Profiling & Sub-Source Chain Auditing",
     "Key Assumptions Check (KAC)",
-    "Reverse-Image-Search Corroboration (RISC)"
+    "Reverse-Image-Search Corroboration (RISC)",
+    "Social Media Persona Mapping (SMPM)"
   ],
   "recent_stories": [
-    "NATO Foreign Ministers Debate Intercepting Russian Missiles Over Ukraine as U.S. Warns Conflict Risks \"Metastasizing\"",
-    "U.S. Announces Turkey Agreed to Phase Out Russian S-400 Systems, Reopening Path to F-35 Program",
-    "U.S. Issues Joint Business-Risk Advisory on China Over Supply-Chain Exit Restrictions and Executive Exit Bans",
-    "Nvidia CEO Faces U.S. Senate Scrutiny Over China AI Chip Diversion and Counterintelligence Risks",
-    "Foxconn and Accenture Confirm Security Incidents After Ransomware Extortion Claims",
-    "CISA Enforces December 3 Patch Deadline for Actively Exploited Rejetto HFS Flaw (CVE-2026-61500)",
-    "U.S. Treasury and FinCEN Target UAE Branches of Pakistan's UBL Under Section 311 Over $775M Iran Shadow-Banking Network",
-    "EU AI Act Legacy Marking Grace Period Expires Under Article 50(2) Alongside Deepfake Prohibitions",
     "Opinion | Will NATO Intercept Putin’s Missiles? – WSJ",
     "Scoop: Saudi defense minister to meet Trump, urge de‑escalation in Iran – Axios",
     "Vietnam to cut tariffs on US industrial goods to zero, US trade chief says – Reuters",
@@ -31,7 +24,15 @@
     "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
     "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
     "BIS significantly eases Syria export controls, moves Syria to Country Group B",
-    "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build‑out"
+    "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build‑out",
+    "US House rejects defense policy bill, raising concern it may fail for the first time",
+    "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+    "New tariff payments have cost Texas importers $47 billion",
+    "U.S. Bureau of Industry and Security Implements Worldwide Export Controls on Four Quantum and Semiconductor Technologies",
+    "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+    "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
+    "Beyond money laundering: Europol exposes the financial architecture of organised crime",
+    "Revised FFIEC BSA/AML Examination Manual"
   ],
   "track_rotation": [
     "Structured Analytic Techniques",
@@ -39,5 +40,5 @@
     "Source and Human Tradecraft",
     "Financial and Supply-Chain Investigation"
   ],
-  "next_track_index": 2
+  "next_track_index": 3
 }
