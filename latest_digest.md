@@ -1,144 +1,150 @@
-# Strategic Intelligence Digest — 2026-12-19  
+# Strategic Intelligence Digest — 2026-12-23  
 
 ---
 
 ## 1️⃣ Geopolitics & Security  
 
-### • Poland prepares for possible battle with Russia on NATO's eastern flank – PBS  
+### • Key Challenges for U.S. Defense and Security Policy in 2027 – War on the Rocks  
 **What Happened:**  
-- Warsaw announced a rapid‑deployment plan to reinforce its eastern border, including additional mechanized brigades and pre‑positioned NATO equipment.  
-- The Polish Ministry of Defence is conducting joint drills with U.S. and British forces to test “high‑intensity” combat scenarios against a Russian incursion.  
+- A War on the Rocks analysis outlines the top strategic, fiscal, and technological hurdles the United States will face in defense and security throughout 2027.  
+- Issues highlighted include great‑power competition in the Indo‑Pacific, budgetary pressures, and the integration of AI/autonomous systems.  
 
 **So What?**  
-- The move signals a hardening of NATO’s forward posture in Central Europe, raising the risk of a conventional clash that could draw the alliance into a broader conflict.  
-- Neighboring states and the alliance will need to reassess force allocation, logistics pipelines, and escalation‑management protocols.  
+- Policymakers must prioritize force‑structure reforms and invest in emerging tech to avoid a capability gap with China and Russia.  
+- Budget constraints could force trade‑offs that affect allied force postures and NATO burden‑sharing.  
 
-**Source:** [PBS article](https://news.google.com/rss/articles/CBMipwFBVV95cUxQcWxLQnRTbzQ5T2Z6c0ducjVfYkE4dllEaEZwTFpGWUxxV3FQRXJreE9rRlZHYUs0MkF1amhDMzVLemdwUmZkRHZqek5NN3F2MkZsYVZ5V2pUYnR1RllJaXJwbFpMZjZCX1E0dDNwVFpIdS1PemNtRVdIS29QT3psTi1RNmRuMkI3clczdXdFZFdlYlFnQmk3VktYOFpFZmhoSzBCeFVobw?oc=5)
+**Source:** [War on the Rocks article](https://news.google.com/rss/articles/CBMijgFBVV95cUxOWVAwV2pxXzNVSWxPTThBeGZDaDhtZ181eC1sbGtjQ3hwVVpNdjY4MVRXSm1vNlhVTENERGtxSTFkanRPaTZOYUlwTllNcVluZFYtNUR6ZU40Sm9xMGlYaHJWUi1NM0ZGMW1Gdlh2Y0FLZlFtWmJIMGR0X1R1bWtrLVNCdC1sTmxKbE51dGZ3?oc=5)
 
-### • Europe‑Russia relations are on a knife edge. Spy agencies disagree on what could happen next – The Guardian  
+### • As Russia probes NATO airspace, Europe debates defending Ukraine’s skies – Atlantic Council  
 **What Happened:**  
-- Recent intelligence briefings from EU and Russian security services reveal starkly different assessments of Moscow’s strategic intent, ranging from “limited coercion” to “full‑scale escalation.”  
-- Analysts cite divergent signals in Russian troop movements, cyber‑activity spikes, and diplomatic rhetoric.  
+- Recent Russian aircraft incursions into NATO‑designated airspace have prompted urgent discussions among European capitals about extending air‑defence coverage over Ukraine.  
+- The Atlantic Council notes divergent views: some allies favor a permanent NATO air‑patrol, while others warn of escalation risks.  
 
 **So What?**  
-- Divergent intelligence assessments risk policy misalignment among NATO members, potentially leading to either over‑reaction or under‑reaction to Russian moves.  
-- Coordination mechanisms must be tightened to ensure a unified response and to avoid miscalculation.  
+- A decision to harden Ukraine’s air‑defence could deter further Russian aggression but may trigger a tit‑for‑tat escalation, complicating NATO‑Russia crisis management.  
+- The debate signals a potential shift in NATO’s collective defence posture, with implications for force allocation and readiness.  
 
-**Source:** [The Guardian article](https://news.google.com/rss/articles/CBMirAFBVV95cUxNX2tYeWphSVRQdUJmTDVfOFNGcU9DVkRGdzg3REN0emVlQksxOHJxTHh6TFp6YmZzWUNNNHJDRUc3WkhWSFhGQUl2REJndHJDRWJnNHhFWlVwNVhXWW1BSHRYdHJDeUh4RWNCUlByWkFHMWF3VUhXa3BTREVFLUQxMW5ieEdyb1U3RXhwa2hOQU5XOU1EV2xrSVNrWDY4Y004R1oxaDRhajJpc3N4?oc=5)
+**Source:** [Atlantic Council analysis](https://news.google.com/rss/articles/CBMivwFBVV95cUxPbUk3dHFEdHJNU3VGMFlOWldwLXhfZ2RFUWxlYzZRTmtDQUdjSXpBa1JEclA4eUZBcGdNSk04Y0wwcDBPc3cyXzAtazZrNnBsdGxjZXpZWUdJa0ZHYzVxdXNjczVmT3ZKX20talB6T2pxdVFpcGlDNVRpWl8wSUIwQ2NvT0txSDl3MnlFY0U5MkpPdEJ0bzBZTlBlSzUxMzIwVWYyRHFkWnQwc2hTdG1FUVg5UXRUME5xRzV3VXpPYw?oc=5)
 
 ---
 
 ## 2️⃣ Economic & Competitive Intelligence  
 
-### • U.S. sanctions 11 entities and five people linked to the Cuban regime – NBC 6 South Florida  
+### • Congress passes tougher chip export controls – Morning Brew  
 **What Happened:**  
-- The Treasury’s Office of Foreign Assets Control (OFAC) added 11 companies and five individuals to the Specially Designated Nationals (SDN) list for facilitating illicit financing of the Cuban government.  
-- The sanctions target sectors including tourism, construction, and cryptocurrency exchanges that have been used to evade existing embargoes.  
+- The U.S. House approved legislation tightening export licensing for advanced semiconductors and related manufacturing equipment.  
+- The rules target China’s ability to acquire cutting‑edge chips, expanding the “entity list” and adding new technology thresholds.  
 
 **So What?**  
-- The expanded sanctions tighten economic pressure on Havana, potentially accelerating internal dissent but also prompting Cuba to deepen ties with non‑U.S. partners (e.g., Russia, China).  
-- U.S. firms with exposure to the listed entities must conduct immediate compliance checks to avoid secondary sanctions.  
+- U.S. chip firms may see reduced sales to Chinese customers, accelerating supply‑chain shifts toward Taiwan, South Korea, and Europe.  
+- Allies could experience pressure to align their own export regimes, potentially fracturing the global semiconductor market.  
 
-**Source:** [NBC 6 South Florida article](https://news.google.com/rss/articles/CBMiugFBVV95cUxQSzFrbmEzVW9rSDh5MG4wRDdXMXRpZ0FfODBsWTk3QkRYOTU0SGtlSkxmam9nN1JCcklrZTFTMWVmVjRFN2Q0ZnhvUUFLYTBlQ1lsQnpUd1VmWktTemRyblRqZXBMUFhmZzZWZ19xb3k5d3ZSOXpUejlORVZQOEhvcTJRWW5pN3djWDhNZEdCY3hBWFktTTh2Vm5HOGJ4OXdiSnZ4TGMwWG96OEhMWkhxUmxtLVJBYm56aEHSAcIBQVVfeXFMTmJneVZkUGhhb2lvMnZZVTZVQURIUTc5YmdHbGFKcjcyV2lHMlI1VU1sbWtPZWhfZDFERlIwNlFPY2lwbjluSE5Pa3FEZGVmRWRzUy0zSnRxX2pHcFlHTEh2OU1SeFF2SHBwS1B2THdsaU5XUFdpWGVac2s1SW9EMG0tZnhuU2R1eFU3Q3ZnX2E1ZG5UcTZfUnRzVXd0djhQTHhMT0Y2T2NFTld1LW9nV0g5d0NxZV9LLVZJcEhXRkRDdHc?oc=5)
+**Source:** [Morning Brew report](https://news.google.com/rss/articles/CBMihwFBVV95cUxOY01tS2NiNWlrWHVPdldnemZLdW5TelZCNlB2M0JkTjEzMDg1N1BERXlScE45dWRrNDJZM1BuX1lvdXVrZ3hJTV91SG0tS2w5UlVIR3FwejRzUVJDRDBUanlCeTVoMUYteGZ5SzZkOHo4TEZLZDFsbUI2X21lWHdyRGtJNkwzMkE?oc=5)
 
-### • Countries are racing to build small nuclear reactors. They disagree on who should pay – CNBC  
+### • EU pushes back against new US export controls on AI chips – dw.com  
 **What Happened:**  
-- A wave of government‑backed projects across the U.S., UK, France, and China aims to commercialize Small Modular Reactors (SMRs) within the next decade.  
-- Policy debates focus on financing models: public‑funded R&D versus private‑sector equity, with some nations proposing “government‑of‑last‑resort” guarantees.  
+- European officials publicly criticized the United States’ recent AI‑chip export restrictions, arguing they undermine EU‑US technology cooperation.  
+- The EU is exploring counter‑measures, including its own licensing regime and incentives for domestic AI‑chip development.  
 
 **So What?**  
-- SMRs could reshape global energy supply chains, creating new export markets for reactor components and fuel services, while also intensifying geopolitical competition over nuclear technology leadership.  
-- Companies in the nuclear supply chain should monitor subsidy programs and export‑control regimes that will dictate market entry barriers.  
+- A trans‑Atlantic rift could force multinational chipmakers to navigate divergent compliance regimes, raising costs and slowing AI innovation.  
+- The EU’s response may accelerate its strategic autonomy agenda, reshaping the global AI supply chain.  
 
-**Source:** [CNBC article](https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html)
+**Source:** [DW article](https://news.google.com/rss/articles/CBMilAFBVV95cUxORWN3Yk82dlNUVzJUd09ENUhCZV9Tbk5udnI5ZXJsVWQ1OHlmSVRkNlpDYzZrREE2aTdsc3VKOVNsa1ktWnVaVzBfLUt1LWp4clM4S3N3TmhidzIxcndmam1SSFRuOG53Ym5iVk5DeWtfWDVqLVdoQ0RWaEprWkhNZ2poZkY1akNnXzRlU3JyMEtTdWs00gGUAUFVX3lxTFBzVzYzZTM0QXRRMzBaaFZUQzRhMHZYNFNGMi1OX3B3Rzl6WVJOR3BqV19GUjhhYVZjcUxweE5qUEI0amVEVVlQQW5ucTF6MzNYTW5EeFVoSHVuVVJISXBmSW5WYWV2V1ZCenlsbUktWFBjLW9QQVBfblo2SjV3d21CT0Q3X3Y2eVlScXdId0xXZEJJQmM?oc=5)
 
 ---
 
 ## 3️⃣ Cyber & OSINT  
 
-### • New Rust‑Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks – The Hacker News  
+### • New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA  
 **What Happened:**  
-- Researchers identified a Rust‑written backdoor, “SUOMIRAT,” delivered through malicious ClickFix social‑engineering lures on compromised WordPress sites.  
-- The payload includes worm‑like propagation, allowing it to spread laterally across networks and exfiltrate credentials.  
+- Researchers disclosed a novel “Demon Cookies” phishing kit that performs an adversary‑in‑the‑middle attack, harvesting Microsoft 365 credentials even when multi‑factor authentication is enabled.  
+- The kit injects malicious cookies into browsers, bypassing conditional access policies and persisting across sessions.  
 
 **So What?**  
-- The use of a compiled Rust binary evades many traditional signature‑based detections, raising the bar for endpoint security.  
-- Organizations running WordPress‑based services must prioritize supply‑chain hygiene and implement network segmentation to limit worm spread.  
+- Organizations relying on MFA for Office 365 may have a false sense of security; detection must focus on anomalous cookie behavior and network traffic.  
+- Threat actors can gain persistent access to corporate email and collaboration tools, enabling espionage or ransomware staging.  
 
-**Source:** [The Hacker News article](https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html)
+**Source:** [The Hacker News article](https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html)
 
-### • Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors – The Hacker News  
+### • Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials  
 **What Happened:**  
-- A threat‑actor group linked to Iran created counterfeit webpages mimicking the Atlantic Council and CBS News, embedding macOS and Windows backdoors in the download bundles.  
-- The campaign leveraged SEO poisoning to drive traffic from legitimate news searches to the malicious mirrors.  
+- A supply‑chain attack compromised the PyMilvus Python SDK release process, inserting malicious code that harvested cloud API keys and AI‑developer credentials.  
+- The compromised package was distributed via PyPI, affecting dozens of downstream projects that integrate Milvus vector databases.  
 
 **So What?**  
-- State‑sponsored actors are exploiting the trust placed in reputable media outlets, increasing the likelihood of successful credential theft and espionage.  
-- Media organizations and their partners should adopt strict content‑integrity verification (e.g., code signing, CSP) and monitor for brand‑impersonation.  
+- Developers using open‑source AI/ML tooling must verify package signatures and monitor for unexpected credential exfiltration.  
+- The incident highlights the growing risk of targeting the software supply chain of emerging AI infrastructure.  
 
-**Source:** [The Hacker News article](https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html)
+**Source:** [The Hacker News article](https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html)
 
 ---
 
 ## 4️⃣ Regulatory, Tech & Financial Crime  
 
-### • OFAC Extends Authorization under Russian Sanctions for Certain Transactions Related to Civil Nuclear Energy – Thompson Hine  
+### • Money‑Laundering‑as‑a‑Service Is Evolving and Expanding, Europol Report Says – ASIS International  
 **What Happened:**  
-- The U.S. Treasury’s Office of Foreign Assets Control issued a limited waiver allowing specific civil‑nuclear transactions that would otherwise be prohibited under the Russia‑related sanctions regime.  
-- The authorization applies to “non‑proliferation‑sensitive” equipment and services, subject to end‑use monitoring.  
+- Europol’s latest report details how criminal groups now offer “Money‑Laundering‑as‑a‑Service” (MLaaS) platforms that automate the layering and integration of illicit proceeds.  
+- The services leverage crypto mixers, darknet marketplaces, and “privacy‑as‑a‑service” providers, lowering the barrier for low‑skill actors.  
 
 **So What?**  
-- While providing a narrow pathway for critical nuclear supply chains, the waiver underscores the delicate balance between sanctions enforcement and maintaining global nuclear safety standards.  
-- Companies in the nuclear sector must implement rigorous due‑diligence and reporting to remain compliant.  
+- Financial institutions must enhance transaction monitoring for crypto‑related flows and partner with law‑enforcement to disrupt MLaaS infrastructure.  
+- Regulators may need to broaden AML definitions to cover service‑provider liability, not just end‑users.  
 
-**Source:** [Thompson Hine article](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNV3Ezdlp6Qm1RN2ZKek5ub0JsMm40SVU5eFRidzl5Tnkza3ltMk1CM2dCVTZSREZNaFpWMEFmcWlhNV9QZmI0MkprT2tNV2tkdFRwaEhzQ1NaS1ZjZnFUUFdhTkwwTG9OVkE5N2hIbEZ2dzRXMEVWbHZNT19sRUlUVmxMTDBiZXFJdkUxQU1YSUNCYmVPWjRYcFNxLVEtX1hkQWhvVk1LUVhLemdLaEI1eDJmeGI1WUFsSWxCYnhUcXFYcXVYbGN3UHVCa1pnOWl6ZEFJOUdKcDM1S2hhaS1veUZ3R1RWOWZNclE?oc=5)
+**Source:** [ASIS International article](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOdmtxWkhkTkhJMzlhdklRZHpkSUpRSW1QZkhQQVNVZlBVelFUbXR3cTBpNEM2dVhISEVFZEJxQnE5VWJiRUtmcmo3TzdVVmw4ZHZXaFdzZE8xc2xVeDhFWHZxX2x3RjdiVElJdUhVbjJMRk1zY3hydVEzWjRpTXU1ZTA3aXNibkdUWFVXVkNIek1oUll4aXhEamRPaWRUcDZXemFkTjA1NW1nc2NTNWJkb0VGTEljQU5tT2UySVdqSmUwWnQtY0puZGZnV3haUUNNTzdoYWVVaTVReWRhSHc?oc=5)
 
-### • Cash App's Block fined nearly $1 B over money‑laundering violations – UPI  
+### • 2nd Meeting of the Judicial Focus Group on Money Laundering and Asset Recovery, Meeting Outcome Report – Eurojust  
 **What Happened:**  
-- The U.S. Financial Crimes Enforcement Network (FinCEN) imposed a $964 million civil penalty on Block, the parent company of Cash App, for willful violations of AML rules, including inadequate transaction monitoring and willful disregard of suspicious activity reports.  
+- Eurojust released the outcome of its second judicial focus group meeting, outlining best practices for cross‑border asset recovery and coordination among EU prosecutors.  
+- The report emphasizes digital‑asset tracing, joint investigative teams, and the need for harmonised legal frameworks.  
 
 **So What?**  
-- The record‑size fine signals heightened regulatory scrutiny of fintech platforms and may prompt industry‑wide upgrades to AML compliance frameworks.  
-- Competitors should anticipate tighter supervisory expectations and consider proactive self‑audits to avoid similar penalties.  
+- Enhanced judicial cooperation will increase the speed and effectiveness of confiscating proceeds from transnational crime, pressuring criminal networks.  
+- Nations outside the EU may face heightened scrutiny as they become conduits for illicit funds seeking EU jurisdictions.  
 
-**Source:** [UPI article](https://news.google.com/rss/articles/CBMimAFBVV95cUxOY3pmSjZhUGRycHhlT2FCeG9BdGRWMjQwZ1hGNjM3ZXNsVTBDMkNReTBkaDhmY1hGTURDckczd01uWm41eUljbV9Eby1aQzE5VHM0V1hkZDNpbWVCNHhaeWRvV3J2d2FYcGtyV0hGWnlHOVF4WldNcWlOWFJnRHlTaFdyQkFSRDNPaVdfVTRyUmg2eVNPSXFDd9IBngFBVV95cUxNXzFnUUxoS2dvVUJLc1doZ2NaSURZNnNmX1BPLWgxRTNlTG9lZm5taXNwR0R5YUsxYmhETE9nNTJfcWZ3Mi1sUk96SjZNS1JRQ2dQYm0zckxiSTBWZnJQODNLT2laTW1sVTZRRTZlMzBacFk4QTkxenFsYWdxRVFka1R6MVloQ09aazEyT2lCYjFuNHhrVkpvM1V2X0UwUQ?oc=5)
+**Source:** [Eurojust report](https://news.google.com/rss/articles/CBMizwFBVV95cUxObGRtUnNKOWZEeWpOWUhHTVlRTU5GdlA0aGdNanlscUhnZ0NrUXpGWW5ibG9XcXZrOFUySTlpTnpLNGNxU2gzazNpR2ZBUGJJTkZFQ2FSVERRTUk3ZzNqT0lPQ1JEODZRSURXaVFlWVZhbVZYQzF6cmlyb1d0SjdNakVZM25SSFFhcDFOZUY2UXNTV2dNX0JVNGhoM2N6S1BMY2NLRHp2TXdaeTJ5bmp2RW55clpqYktCLWpMVDlWdThnZWNIanNDajctUU5vUWc?oc=5)
 
 ---
 
-## 5️⃣ Investigation Method of the Day – Financial and Supply‑Chain Investigation (Intermediate)
+## 📚 Investigation Method of the Day – Structured Analytic Techniques (Intermediate)  
 
-**Method Name:** **Beneficial Ownership Network Analysis (BONA)**  
+### **Method Name:** Critical Uncertainty Mapping (CUM)  
 
-### When to Use It  
-- You need to trace the ultimate owners behind a series of corporate entities that appear in a supply‑chain or financial transaction.  
-- The target environment includes layered shell companies, offshore jurisdictions, or complex joint‑venture structures.  
+#### When to Use It  
+- When you need to explore a range of plausible futures and identify the *key uncertainties* that will most influence outcomes.  
+- Ideal for strategic planning, policy formulation, or threat assessment where data is incomplete and multiple drivers interact.  
 
-### Step‑by‑Step Workflow  
+#### Step‑by‑Step Workflow  
 
-1. **Collect Entity Data** – Gather registration records, corporate filings, and open‑source registries (e.g., OpenCorporates, national company registers).  
-2. **Map Direct Ownership** – Build a spreadsheet linking each entity to its listed shareholders/directors, noting % ownership and jurisdiction.  
-3. **Enrich with Beneficial Owner Registers** – Pull data from AML‑related registries (e.g., EU’s Beneficial Ownership Register, U.S. FinCEN BOI) to replace nominee names with natural persons where possible.  
-4. **Construct a Network Graph** – Import the ownership matrix into a graph‑analysis tool (e.g., Neo4j, Gephi) to visualize connections, identify clusters, and spot “hub” individuals who appear across multiple entities.  
-5. **Apply Attribution Filters** – Cross‑reference hub individuals against sanctions lists, politically exposed persons (PEP) databases, and adverse media feeds to assess risk.  
+1. **Define the Decision Question** – Clearly state the strategic problem (e.g., “How will AI‑chip export controls affect U.S. tech competitiveness by 2029?”).  
+2. **Identify Primary Drivers** – List all major factors (technological, economic, political, regulatory) that could affect the question.  
+3. **Select Critical Uncertainties** – From the driver list, pick 2‑4 variables whose future states are highly uncertain *and* have high impact.  
+4. **Construct a 2×2 Matrix** – Place the uncertainties on the axes (e.g., “U.S. enforcement strictness” vs. “EU counter‑measure intensity”). This yields four distinct scenario quadrants.  
+5. **Develop Narrative Scenarios** – Write a short (≈300‑word) story for each quadrant, describing how the world looks when those uncertainty states materialise.  
+6. **Derive Implications & Indicators** – For each scenario, note strategic implications and early‑warning signals that would indicate the scenario is unfolding.  
 
-### Mini Case Example  
-*Scenario:* A U.S. importer receives invoices from “Alpha Metals Ltd.” (registered in the British Virgin Islands). The supplier claims the ultimate owner is “Global Resources Inc.” in the Netherlands. Using BONA, an analyst discovers that both entities share a common 45 % shareholder—“John Doe,” a known associate of a sanctioned Russian oligarch—exposing a hidden compliance risk.  
+#### Mini Case Example  
+*Question:* “What will be the impact on the European AI‑chip market if the U.S. tightens export controls?”  
 
-### 10‑Minute Practice Drill  
-1. Choose a publicly listed multinational (e.g., a major electronics manufacturer).  
-2. Locate its most recent annual report and extract the list of subsidiaries.  
-3. Using a free tool like **OpenCorporates**, pull the ownership data for two subsidiaries in different jurisdictions.  
-4. Sketch a quick two‑node diagram on paper linking the parent to each subsidiary and note any overlapping shareholders.  
-5. Identify whether any overlapping shareholder appears on a sanctions or PEP list (use the U.S. Treasury’s OFAC list).  
+- **Drivers:** U.S. policy, EU industrial policy, Chinese demand, supply‑chain diversification.  
+- **Critical Uncertainties:** (A) U.S. enforcement intensity (strict vs. lenient); (B) EU’s counter‑regulatory response (cooperative vs. protectionist).  
+- **Matrix:** Four scenarios ranging from “Strict US / Cooperative EU” (joint R&D) to “Lenient US / Protectionist EU” (fragmented market).  
 
-*Goal:* Experience the mechanics of linking entities and spotting red‑flag ownership patterns in under ten minutes.  
+#### 10‑Minute Practice Drill  
+1. Grab a current strategic issue (e.g., “Future of NATO air‑defence over Ukraine”).  
+2. List 6‑8 drivers in 2 minutes.  
+3. Choose the two most uncertain/high‑impact drivers.  
+4. Sketch a quick 2×2 matrix on a scrap of paper.  
+5. Write a 2‑sentence headline for each quadrant (e.g., “NATO‑Led Sky Shield” vs. “Russian Air Dominance”).  
 
-### Tools / Further Reading  
-- **Neo4j Desktop** – free graph database for building and querying ownership networks.  
-- **FinCEN Beneficial Ownership Information (BOI) Database** – official U.S. repository of reported beneficial owners.  
+*Goal:* Build the habit of visualising uncertainty space quickly, enabling faster scenario brainstorming in meetings.  
+
+#### Tools / Further Reading  
+- **Tool:** *Scenariogeneration* plugin for Microsoft PowerPoint or free online matrix templates (e.g., Lucidchart).  
+- **Reading:** *“Strategic Futures: The Art of Scenario Planning”* – NATO Defense College, 2023 (available via NATO’s open‑source library).  
 
 ---
 
-*Stay vigilant, stay analytical.*  
+Stay ahead of the curve.  
 
 ---
