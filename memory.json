@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-23",
+  "last_run": "2026-12-25",
   "taught_methods": [
     "Analysis of Competing Hypotheses (ACH)",
     "Infrastructure Pivoting via Certificate Transparency & Passive DNS Correlation",
@@ -8,17 +8,10 @@
     "Reverse-Image-Search Corroboration (RISC)",
     "Social Media Persona Mapping (SMPM)",
     "Beneficial Ownership Network Analysis (BONA)",
-    "Critical Uncertainty Mapping"
+    "Critical Uncertainty Mapping",
+    "Cross-Platform Timestamp Corroboration (CPTC)"
   ],
   "recent_stories": [
-    "US House rejects defense policy bill, raising concern it may fail for the first time",
-    "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-    "New tariff payments have cost Texas importers $47 billion",
-    "U.S. Bureau of Industry and Security Implements Worldwide Export Controls on Four Quantum and Semiconductor Technologies",
-    "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
-    "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
-    "Beyond money laundering: Europol exposes the financial architecture of organised crime",
-    "Revised FFIEC BSA/AML Examination Manual",
     "Poland prepares for possible battle with Russia on NATO's eastern flank – PBS",
     "Europe-Russia relations are on a knife edge. Spy agencies disagree on what could happen next – The Guardian",
     "U.S. sanctions 11 entities and five people linked to the Cuban regime – NBC 6 South Florida",
@@ -34,7 +27,15 @@
     "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
     "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
     "Money-Laundering-as-a-Service Is Evolving and Expanding, Europol Report Says - ASIS International",
-    "2nd Meeting of the Judicial Focus Group on Money Laundering and Asset Recovery, Meeting Outcome Report - Eurojust"
+    "2nd Meeting of the Judicial Focus Group on Money Laundering and Asset Recovery, Meeting Outcome Report - Eurojust",
+    "Trump Says Ukraine Will Get US Air Defense Interceptors Soon",
+    "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+    "Trump says he will sign chip-focused Export Controls Modernization Act",
+    "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
+    "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+    "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+    "FinCEN asks Fifth Circuit to revive anti-money laundering rule",
+    "Weekly Roundup: FinCEN Finalizes Whistleblower Program, Citigroup Sells Frozen Stakes, and More"
   ],
   "track_rotation": [
     "Structured Analytic Techniques",
@@ -42,5 +43,5 @@
     "Source and Human Tradecraft",
     "Financial and Supply-Chain Investigation"
   ],
-  "next_track_index": 1
+  "next_track_index": 2
 }
