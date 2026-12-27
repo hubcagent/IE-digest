@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-25",
+  "last_run": "2026-12-27",
   "taught_methods": [
     "Analysis of Competing Hypotheses (ACH)",
     "Infrastructure Pivoting via Certificate Transparency & Passive DNS Correlation",
@@ -9,17 +9,10 @@
     "Social Media Persona Mapping (SMPM)",
     "Beneficial Ownership Network Analysis (BONA)",
     "Critical Uncertainty Mapping",
-    "Cross-Platform Timestamp Corroboration (CPTC)"
+    "Cross-Platform Timestamp Corroboration (CPTC)",
+    "Source Credibility Scoring (SCS)"
   ],
   "recent_stories": [
-    "Poland prepares for possible battle with Russia on NATO's eastern flank – PBS",
-    "Europe-Russia relations are on a knife edge. Spy agencies disagree on what could happen next – The Guardian",
-    "U.S. sanctions 11 entities and five people linked to the Cuban regime – NBC 6 South Florida",
-    "Countries are racing to build small nuclear reactors. They disagree on who should pay – CNBC",
-    "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks – The Hacker News",
-    "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors – The Hacker News",
-    "OFAC Extends Authorization under Russian Sanctions for Certain Transactions Related to Civil Nuclear Energy – Thompson Hine",
-    "Cash App's Block fined nearly $1 B over money-laundering violations – UPI",
     "Key Challenges for U.S. Defense and Security Policy in 2027 - War on the Rocks",
     "As Russia probes NATO airspace, Europe debates defending Ukraine’s skies - Atlantic Council",
     "Congress passes tougher chip export controls - Morning Brew",
@@ -35,7 +28,15 @@
     "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
     "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
     "FinCEN asks Fifth Circuit to revive anti-money laundering rule",
-    "Weekly Roundup: FinCEN Finalizes Whistleblower Program, Citigroup Sells Frozen Stakes, and More"
+    "Weekly Roundup: FinCEN Finalizes Whistleblower Program, Citigroup Sells Frozen Stakes, and More",
+    "EU, NATO leaders stand behind Finland after shooting down Russian missile",
+    "Hezbollah's top military commander killed in Israeli air strike",
+    "China vows to retaliate against US chip export controls",
+    "China's lookalike cars are forcing Western automakers into a fight on two fronts",
+    "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+    "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+    "Türkiye shuts down 18 illegal payment websites in money laundering probe",
+    "Why anti-money laundering reforms are falling short in Nigeria and Kenya"
   ],
   "track_rotation": [
     "Structured Analytic Techniques",
@@ -43,5 +44,5 @@
     "Source and Human Tradecraft",
     "Financial and Supply-Chain Investigation"
   ],
-  "next_track_index": 2
+  "next_track_index": 3
 }
