@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-27",
+  "last_run": "2026-12-29",
   "taught_methods": [
     "Analysis of Competing Hypotheses (ACH)",
     "Infrastructure Pivoting via Certificate Transparency & Passive DNS Correlation",
@@ -10,17 +10,10 @@
     "Beneficial Ownership Network Analysis (BONA)",
     "Critical Uncertainty Mapping",
     "Cross-Platform Timestamp Corroboration (CPTC)",
-    "Source Credibility Scoring (SCS)"
+    "Source Credibility Scoring (SCS)",
+    "Multi-Source Ledger Correlation (MSLC)"
   ],
   "recent_stories": [
-    "Key Challenges for U.S. Defense and Security Policy in 2027 - War on the Rocks",
-    "As Russia probes NATO airspace, Europe debates defending Ukraine’s skies - Atlantic Council",
-    "Congress passes tougher chip export controls - Morning Brew",
-    "EU pushes back against new US export controls on AI chips - dw.com",
-    "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
-    "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
-    "Money-Laundering-as-a-Service Is Evolving and Expanding, Europol Report Says - ASIS International",
-    "2nd Meeting of the Judicial Focus Group on Money Laundering and Asset Recovery, Meeting Outcome Report - Eurojust",
     "Trump Says Ukraine Will Get US Air Defense Interceptors Soon",
     "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
     "Trump says he will sign chip-focused Export Controls Modernization Act",
@@ -36,7 +29,15 @@
     "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
     "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
     "Türkiye shuts down 18 illegal payment websites in money laundering probe",
-    "Why anti-money laundering reforms are falling short in Nigeria and Kenya"
+    "Why anti-money laundering reforms are falling short in Nigeria and Kenya",
+    "US intelligence flagged Cuba’s drone program before Havana strike",
+    "Democrats push war powers measure after Trump’s strikes on Cuba",
+    "U.S. Congress passes the Export Controls Modernization Act of 2026 codifying and expanding advanced semiconductor and remote access restrictions",
+    "How Chinese Carmakers Are Avoiding Europe’s Tariffs: Building EVs in Spain",
+    "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+    "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
+    "Several Anti-Money Laundering Rules Narrowed, Delayed, Or Vacated",
+    "Georgian national guilty in money-laundering scheme tied to $3B in Medicare claims"
   ],
   "track_rotation": [
     "Structured Analytic Techniques",
@@ -44,5 +45,5 @@
     "Source and Human Tradecraft",
     "Financial and Supply-Chain Investigation"
   ],
-  "next_track_index": 3
+  "next_track_index": 0
 }
