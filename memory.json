@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-29",
+  "last_run": "2026-12-31",
   "taught_methods": [
     "Analysis of Competing Hypotheses (ACH)",
     "Infrastructure Pivoting via Certificate Transparency & Passive DNS Correlation",
@@ -11,17 +11,10 @@
     "Critical Uncertainty Mapping",
     "Cross-Platform Timestamp Corroboration (CPTC)",
     "Source Credibility Scoring (SCS)",
-    "Multi-Source Ledger Correlation (MSLC)"
+    "Multi-Source Ledger Correlation (MSLC)",
+    "Pre‑Mortem Analysis"
   ],
   "recent_stories": [
-    "Trump Says Ukraine Will Get US Air Defense Interceptors Soon",
-    "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
-    "Trump says he will sign chip-focused Export Controls Modernization Act",
-    "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
-    "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
-    "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
-    "FinCEN asks Fifth Circuit to revive anti-money laundering rule",
-    "Weekly Roundup: FinCEN Finalizes Whistleblower Program, Citigroup Sells Frozen Stakes, and More",
     "EU, NATO leaders stand behind Finland after shooting down Russian missile",
     "Hezbollah's top military commander killed in Israeli air strike",
     "China vows to retaliate against US chip export controls",
@@ -37,7 +30,15 @@
     "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
     "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
     "Several Anti-Money Laundering Rules Narrowed, Delayed, Or Vacated",
-    "Georgian national guilty in money-laundering scheme tied to $3B in Medicare claims"
+    "Georgian national guilty in money-laundering scheme tied to $3B in Medicare claims",
+    "Poland rejects Russian suggestion that NATO return to 1997 borders",
+    "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+    "New US tariffs on Canadian autos, steel set to go into effect on New Year’s Day",
+    "Trump shocks markets with new copper tariffs, causing prices to surge",
+    "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+    "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+    "FinCEN Extends Prohibition on MEXC Global Fund Transmittals Over Russian Illicit Finance Concerns",
+    "Cambodia detains North Korean man over fraud, money laundering charges linked to $1.2 billion in bitcoin transfers: report"
   ],
   "track_rotation": [
     "Structured Analytic Techniques",
@@ -45,5 +46,5 @@
     "Source and Human Tradecraft",
     "Financial and Supply-Chain Investigation"
   ],
-  "next_track_index": 0
+  "next_track_index": 1
 }
