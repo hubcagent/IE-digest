@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-31",
+  "last_run": "2027-01-01",
   "taught_methods": [
     "Analysis of Competing Hypotheses (ACH)",
     "Infrastructure Pivoting via Certificate Transparency & Passive DNS Correlation",
@@ -12,17 +12,10 @@
     "Cross-Platform Timestamp Corroboration (CPTC)",
     "Source Credibility Scoring (SCS)",
     "Multi-Source Ledger Correlation (MSLC)",
-    "Pre‑Mortem Analysis"
+    "Pre‑Mortem Analysis",
+    "Geolocation Verification via Satellite Imagery Cross-Referencing (GVSIC)"
   ],
   "recent_stories": [
-    "EU, NATO leaders stand behind Finland after shooting down Russian missile",
-    "Hezbollah's top military commander killed in Israeli air strike",
-    "China vows to retaliate against US chip export controls",
-    "China's lookalike cars are forcing Western automakers into a fight on two fronts",
-    "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
-    "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
-    "Türkiye shuts down 18 illegal payment websites in money laundering probe",
-    "Why anti-money laundering reforms are falling short in Nigeria and Kenya",
     "US intelligence flagged Cuba’s drone program before Havana strike",
     "Democrats push war powers measure after Trump’s strikes on Cuba",
     "U.S. Congress passes the Export Controls Modernization Act of 2026 codifying and expanding advanced semiconductor and remote access restrictions",
@@ -38,7 +31,15 @@
     "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
     "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
     "FinCEN Extends Prohibition on MEXC Global Fund Transmittals Over Russian Illicit Finance Concerns",
-    "Cambodia detains North Korean man over fraud, money laundering charges linked to $1.2 billion in bitcoin transfers: report"
+    "Cambodia detains North Korean man over fraud, money laundering charges linked to $1.2 billion in bitcoin transfers: report",
+    "Palm Beach missile defense systems receive extended stay as Caribbean security alert is issued",
+    "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
+    "The U.S. raises tariffs on vehicles and auto parts from Canada to 35%",
+    "The strongest El Niño in decades is set to push up shipping and food prices in 2027",
+    "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+    "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+    "Anti-Money Laundering and Trade Sanctions Rules for Financial Institutions",
+    "The government squeezes in one more startup stake before 2027"
   ],
   "track_rotation": [
     "Structured Analytic Techniques",
@@ -46,5 +47,5 @@
     "Source and Human Tradecraft",
     "Financial and Supply-Chain Investigation"
   ],
-  "next_track_index": 1
+  "next_track_index": 2
 }
